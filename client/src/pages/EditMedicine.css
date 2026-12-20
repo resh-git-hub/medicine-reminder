@@ -1,0 +1,97 @@
+
+.edit-medicine-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.edit-header {
+  background: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.edit-header h2 {
+  color: #6554c0;
+}
+
+.edit-header button {
+  background: #e5efff;
+  color: #3269ae;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.edit-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.edit-container h1 {
+  margin-bottom: 8px;
+}
+
+.edit-container p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.edit-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-container label {
+  margin: 12px 0 7px;
+  font-weight: bold;
+  color: #333;
+}
+
+.edit-container input,
+.edit-container textarea {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.edit-container input:focus,
+.edit-container textarea:focus {
+  border-color: #6554c0;
+}
+
+.edit-container textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.update-btn {
+  margin-top: 25px;
+  padding: 14px;
+  background: #6554c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.update-btn:hover {
+  background: #5140a8;
+}
+
+@media (max-width: 650px) {
+  .edit-container {
+    margin: 20px;
+    padding: 22px;
+  }
+}

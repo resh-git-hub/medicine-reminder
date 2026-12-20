@@ -1,0 +1,190 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background: #f6f7fb;
+  font-family: Arial, sans-serif;
+  color: #25243a;
+}
+
+.dashboard-header {
+  background: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.dashboard-header h2 {
+  color: #6554c0;
+  margin: 0;
+}
+
+.add-btn {
+  background: #6554c0;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.welcome-section h1 {
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #777;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.summary-card h3 {
+  font-size: 15px;
+  color: #777;
+}
+
+.summary-card h2 {
+  font-size: 30px;
+  margin-bottom: 0;
+}
+
+.due { border-left: 5px solid #e9a23b; }
+.upcoming { border-left: 5px solid #5188db; }
+.missed { border-left: 5px solid #e45b65; }
+.taken { border-left: 5px solid #45ad79; }
+
+.medicine-section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.section-heading input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.medicine-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.medicine-card {
+  border: 1px solid #eee;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.medicine-info h3 {
+  margin: 0 0 8px;
+}
+
+.medicine-info p {
+  color: #777;
+  margin: 5px 0;
+}
+
+.status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.due-now {
+  background: #fff0d7;
+  color: #a56b0a;
+}
+
+.status.upcoming {
+  background: #e5efff;
+  color: #3269ae;
+}
+
+.status.missed {
+  background: #ffe5e7;
+  color: #c03945;
+}
+
+.status.taken {
+  background: #e0f6e9;
+  color: #218451;
+}
+
+.medicine-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.medicine-actions button {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.taken-btn {
+  background: #e0f6e9;
+  color: #218451;
+}
+
+.edit-btn {
+  background: #e5efff;
+  color: #3269ae;
+}
+
+.delete-btn {
+  background: #ffe5e7;
+  color: #c03945;
+}
+
+@media (max-width: 600px) {
+  .medicine-section {
+    padding: 15px;
+  }
+
+  .medicine-card {
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,97 @@
+
+.add-medicine-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.add-medicine-header {
+  background: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-medicine-header h2 {
+  color: #6554c0;
+}
+
+.add-medicine-header button {
+  background: #e5efff;
+  color: #3269ae;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.add-medicine-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.add-medicine-container h1 {
+  margin-bottom: 8px;
+}
+
+.add-medicine-container p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.add-medicine-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-medicine-container label {
+  margin: 12px 0 7px;
+  font-weight: bold;
+  color: #333;
+}
+
+.add-medicine-container input,
+.add-medicine-container textarea {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.add-medicine-container input:focus,
+.add-medicine-container textarea:focus {
+  border-color: #6554c0;
+}
+
+.add-medicine-container textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.save-medicine-btn {
+  margin-top: 25px;
+  padding: 14px;
+  background: #6554c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-medicine-btn:hover {
+  background: #5140a8;
+}
+
+@media (max-width: 650px) {
+  .add-medicine-container {
+    margin: 20px;
+    padding: 22px;
+  }
+}
