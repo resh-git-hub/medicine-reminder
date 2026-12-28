@@ -15,23 +15,42 @@ function Login() {
     setError("");
 
     try {
+      console.log("Login button clicked");
+
       const response = await API.post("/auth/login", {
         email,
         password,
       });
 
-      localStorage.setItem("user", JSON.stringify(response.data.user));
-      navigate("/");
+      console.log("Backend response:", response.data);
+
+      if (!response.data.user) {
+        setError("User details are missing from backend response.");
+        return;
+      }
+
+      localStorage.setItem(
+        "user",
+        JSON.stringify(response.data.user)
+      );
+
+      console.log("Navigating to Dashboard");
+
+      navigate("/dashboard");
+
     } catch (err) {
+      console.log("Login error:", err.response?.data || err);
+
       setError(
-        err.response?.data?.message || "Login failed. Please try again."
+        err.response?.data?.message || "Login failed"
       );
     }
   };
 
   return (
-    <div>
-      <h2>Login</h2>
+    <div className="auth-container">
+      <h2>Medicine Reminder</h2>
+      <h3>Login</h3>
 
       <form onSubmit={handleLogin}>
         <input
@@ -56,7 +75,8 @@ function Login() {
       {error && <p style={{ color: "red" }}>{error}</p>}
 
       <p>
-        Don't have an account? <Link to="/register">Register</Link>
+        Don't have an account?
+        <Link to="/register"> Register</Link>
       </p>
     </div>
   );

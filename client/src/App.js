@@ -1,6 +1,6 @@
 
 import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import Dashboard from "./pages/Dashboard";
 import AddMedicine from "./pages/AddMedicine";
@@ -13,21 +13,20 @@ function App() {
     <BrowserRouter>
       <Routes>
 
-        <Route path="/login" element={<Login />} />
+        {/* First page */}
+        <Route path="/" element={<Navigate to="/login" replace />} />
 
+        {/* Authentication pages */}
+        <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
 
-        <Route path="/" element={<Dashboard />} />
+        {/* Application pages */}
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/add-medicine" element={<AddMedicine />} />
+        <Route path="/edit-medicine/:id" element={<EditMedicine />} />
 
-        <Route
-          path="/add-medicine"
-          element={<AddMedicine />}
-        />
-
-        <Route
-          path="/edit-medicine/:id"
-          element={<EditMedicine />}
-        />
+        {/* Unknown page */}
+        <Route path="*" element={<Navigate to="/login" replace />} />
 
       </Routes>
     </BrowserRouter>
